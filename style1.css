@@ -1,0 +1,24 @@
+header{
+    background-color:green;
+    color:white;
+    text-align:center;
+    padding:60px 
+}
+main{
+    background-color:white;
+    color:black;
+    text-align:center;
+    padding:100px
+}
+button{
+    background-color:green;
+    color:white;
+    text-align:center;
+    padding:8px
+}
+footer{
+    background-color:black;
+    color:white;
+    text-align:center;
+    padding:20px
+}
